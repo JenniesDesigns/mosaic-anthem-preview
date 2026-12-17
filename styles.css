@@ -94,3 +94,14 @@
 
 /* Artwork-only storefront windows; preserve existing window geometry. */
 .mosaic-photo{padding:0;background:#fff}.mosaic-photo img{display:block;object-fit:contain;object-position:center;padding:1%;box-sizing:border-box}
+
+/* Launch test: compact shopping layout, existing artwork and URLs retained. */
+.header nav{align-items:center}
+.header nav a[href="https://mosaic-anthem.printify.me/"]{background:#B51D59;color:white;padding:12px 18px;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.shop-window:hover{outline:none}.window-design:hover .window-design-title,.window-design:focus-visible .window-design-title{text-decoration:underline;color:#ff91b9}.window-enter{display:block}.window-enter:hover strong{filter:brightness(1.15)}
+.section.shop{padding:clamp(24px,4vw,55px) clamp(16px,5vw,85px)}
+.shop .section-heading{margin:16px 0 22px;max-width:none}.shop h1{font-size:clamp(36px,4vw,58px);line-height:1.1;margin:0 0 8px}.shop .section-heading p{margin:0}
+.shop .merch-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.shop .merch-frame{aspect-ratio:1;margin:8px;border-width:5px;padding:4px}.shop .merch-copy{padding:12px;gap:8px}.shop .merch-copy h3{font-size:clamp(21px,2vw,29px);overflow-wrap:anywhere}.shop .merch-copy p{margin:0}.shop .merch-copy strong{min-height:44px;display:grid;place-items:center;padding:10px 5px}.shop .brand-story{margin-top:28px}
+@media(max-width:1050px){.shop .merch-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.header nav{gap:12px}}
+@media(max-width:720px){.shop .merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.header nav{align-items:stretch}.shop .merch-copy{padding:8px}.shop .merch-frame{margin:5px;border-width:4px}.shop .merch-copy h3{font-size:21px}}
+@media(max-width:340px){.shop .merch-grid{grid-template-columns:1fr}}
